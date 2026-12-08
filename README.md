@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="greece.gif" alt="A boy in a chiton walking along a marble road past columns, olive trees and a temple on the hill" width="100%"/>
+  <img src="greece.gif" alt="A boy walking along an old road below the Acropolis, past olive trees, cypresses and the sea" width="100%"/>
 </p>
